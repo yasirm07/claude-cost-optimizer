@@ -1,0 +1,2828 @@
+[
+  {
+    "id": "gen-0",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-11T20:03:00",
+    "tokens_prompt": 281,
+    "tokens_completion": 601,
+    "total_cost": 0.009858,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-1",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-11T18:53:00",
+    "tokens_prompt": 622,
+    "tokens_completion": 927,
+    "total_cost": 0.001314,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-2",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-11T18:27:00",
+    "tokens_prompt": 624,
+    "tokens_completion": 473,
+    "total_cost": 0.044835,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-3",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-11T11:35:00",
+    "tokens_prompt": 572,
+    "tokens_completion": 477,
+    "total_cost": 0.008871,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-4",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-11T20:14:00",
+    "tokens_prompt": 767,
+    "tokens_completion": 1305,
+    "total_cost": 0.021876,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-5",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-11T15:40:00",
+    "tokens_prompt": 479,
+    "tokens_completion": 1793,
+    "total_cost": 0.14166,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-6",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-11T14:08:00",
+    "tokens_prompt": 576,
+    "tokens_completion": 702,
+    "total_cost": 0.001022,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-7",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-11T17:57:00",
+    "tokens_prompt": 287,
+    "tokens_completion": 342,
+    "total_cost": 0.005991,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-8",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-11T21:57:00",
+    "tokens_prompt": 547,
+    "tokens_completion": 1243,
+    "total_cost": 0.020286,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-9",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-11T11:52:00",
+    "tokens_prompt": 266,
+    "tokens_completion": 856,
+    "total_cost": 0.001136,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-10",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-11T20:19:00",
+    "tokens_prompt": 486,
+    "tokens_completion": 1039,
+    "total_cost": 0.00142,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-11",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T15:45:00",
+    "tokens_prompt": 1008,
+    "tokens_completion": 820,
+    "total_cost": 0.015324,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-12",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-12T09:19:00",
+    "tokens_prompt": 391,
+    "tokens_completion": 1421,
+    "total_cost": 0.11244,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-13",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T14:55:00",
+    "tokens_prompt": 87,
+    "tokens_completion": 167,
+    "total_cost": 0.002766,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-14",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T13:18:00",
+    "tokens_prompt": 477,
+    "tokens_completion": 50,
+    "total_cost": 0.002181,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-15",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T18:28:00",
+    "tokens_prompt": 756,
+    "tokens_completion": 431,
+    "total_cost": 0.008733,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-16",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T15:29:00",
+    "tokens_prompt": 874,
+    "tokens_completion": 785,
+    "total_cost": 0.014397,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-17",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T10:48:00",
+    "tokens_prompt": 133,
+    "tokens_completion": 344,
+    "total_cost": 0.005559,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-18",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-12T09:00:00",
+    "tokens_prompt": 952,
+    "tokens_completion": 908,
+    "total_cost": 0.016476,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-19",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T10:58:00",
+    "tokens_prompt": 204,
+    "tokens_completion": 843,
+    "total_cost": 0.013257,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-20",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-13T20:41:00",
+    "tokens_prompt": 1133,
+    "tokens_completion": 526,
+    "total_cost": 0.056445,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-21",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-13T22:14:00",
+    "tokens_prompt": 465,
+    "tokens_completion": 1452,
+    "total_cost": 0.001931,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-22",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T20:59:00",
+    "tokens_prompt": 593,
+    "tokens_completion": 1683,
+    "total_cost": 0.027024,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-23",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T20:55:00",
+    "tokens_prompt": 280,
+    "tokens_completion": 1863,
+    "total_cost": 0.028785,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-24",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-13T11:06:00",
+    "tokens_prompt": 405,
+    "tokens_completion": 270,
+    "total_cost": 0.000439,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-25",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T09:43:00",
+    "tokens_prompt": 622,
+    "tokens_completion": 624,
+    "total_cost": 0.011226,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-26",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T21:55:00",
+    "tokens_prompt": 272,
+    "tokens_completion": 265,
+    "total_cost": 0.004791,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-27",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T13:10:00",
+    "tokens_prompt": 655,
+    "tokens_completion": 610,
+    "total_cost": 0.011115,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-28",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-13T22:15:00",
+    "tokens_prompt": 828,
+    "tokens_completion": 443,
+    "total_cost": 0.045645,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-29",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-13T16:20:00",
+    "tokens_prompt": 178,
+    "tokens_completion": 248,
+    "total_cost": 0.004254,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-30",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-13T19:07:00",
+    "tokens_prompt": 168,
+    "tokens_completion": 345,
+    "total_cost": 0.028395,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-31",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T21:15:00",
+    "tokens_prompt": 773,
+    "tokens_completion": 862,
+    "total_cost": 0.001271,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-32",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-14T21:40:00",
+    "tokens_prompt": 970,
+    "tokens_completion": 416,
+    "total_cost": 0.04575,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-33",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T09:42:00",
+    "tokens_prompt": 512,
+    "tokens_completion": 1210,
+    "total_cost": 0.001641,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-34",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-14T17:26:00",
+    "tokens_prompt": 298,
+    "tokens_completion": 113,
+    "total_cost": 0.002589,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-35",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-14T12:03:00",
+    "tokens_prompt": 519,
+    "tokens_completion": 577,
+    "total_cost": 0.010212,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-36",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-14T22:41:00",
+    "tokens_prompt": 436,
+    "tokens_completion": 479,
+    "total_cost": 0.008493,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-37",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-14T12:55:00",
+    "tokens_prompt": 736,
+    "tokens_completion": 658,
+    "total_cost": 0.012078,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-38",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T19:30:00",
+    "tokens_prompt": 546,
+    "tokens_completion": 1471,
+    "total_cost": 0.001975,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-39",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T10:44:00",
+    "tokens_prompt": 265,
+    "tokens_completion": 668,
+    "total_cost": 0.000901,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-40",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T09:22:00",
+    "tokens_prompt": 736,
+    "tokens_completion": 131,
+    "total_cost": 0.000348,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-41",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T20:39:00",
+    "tokens_prompt": 511,
+    "tokens_completion": 707,
+    "total_cost": 0.001012,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-42",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-14T08:49:00",
+    "tokens_prompt": 799,
+    "tokens_completion": 834,
+    "total_cost": 0.014907,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-43",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-14T15:17:00",
+    "tokens_prompt": 1032,
+    "tokens_completion": 428,
+    "total_cost": 0.009516,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-44",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-14T09:59:00",
+    "tokens_prompt": 664,
+    "tokens_completion": 643,
+    "total_cost": 0.00097,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-45",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-15T21:51:00",
+    "tokens_prompt": 552,
+    "tokens_completion": 902,
+    "total_cost": 0.001266,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-46",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-15T17:15:00",
+    "tokens_prompt": 386,
+    "tokens_completion": 1043,
+    "total_cost": 0.084015,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-47",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T21:35:00",
+    "tokens_prompt": 430,
+    "tokens_completion": 801,
+    "total_cost": 0.013305,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-48",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T12:55:00",
+    "tokens_prompt": 751,
+    "tokens_completion": 892,
+    "total_cost": 0.015633,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-49",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T22:53:00",
+    "tokens_prompt": 277,
+    "tokens_completion": 357,
+    "total_cost": 0.006186,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-50",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T15:18:00",
+    "tokens_prompt": 550,
+    "tokens_completion": 1536,
+    "total_cost": 0.02469,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-51",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T21:04:00",
+    "tokens_prompt": 200,
+    "tokens_completion": 404,
+    "total_cost": 0.00666,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-52",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-15T21:15:00",
+    "tokens_prompt": 943,
+    "tokens_completion": 700,
+    "total_cost": 0.001111,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-53",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T13:22:00",
+    "tokens_prompt": 508,
+    "tokens_completion": 1579,
+    "total_cost": 0.025209,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-54",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T10:24:00",
+    "tokens_prompt": 710,
+    "tokens_completion": 1195,
+    "total_cost": 0.020055,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-55",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-15T12:42:00",
+    "tokens_prompt": 469,
+    "tokens_completion": 1239,
+    "total_cost": 0.09996,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-56",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T20:18:00",
+    "tokens_prompt": 377,
+    "tokens_completion": 1621,
+    "total_cost": 0.025446,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-57",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T19:22:00",
+    "tokens_prompt": 666,
+    "tokens_completion": 1446,
+    "total_cost": 0.023688,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-58",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T21:47:00",
+    "tokens_prompt": 353,
+    "tokens_completion": 1135,
+    "total_cost": 0.018084,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-59",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-15T10:53:00",
+    "tokens_prompt": 119,
+    "tokens_completion": 311,
+    "total_cost": 0.005022,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-60",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-16T21:40:00",
+    "tokens_prompt": 271,
+    "tokens_completion": 445,
+    "total_cost": 0.007488,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-61",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-16T13:44:00",
+    "tokens_prompt": 330,
+    "tokens_completion": 1434,
+    "total_cost": 0.0225,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-62",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-16T11:26:00",
+    "tokens_prompt": 305,
+    "tokens_completion": 414,
+    "total_cost": 0.000594,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-63",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-16T20:51:00",
+    "tokens_prompt": 940,
+    "tokens_completion": 745,
+    "total_cost": 0.013995,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-64",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-16T08:06:00",
+    "tokens_prompt": 787,
+    "tokens_completion": 720,
+    "total_cost": 0.001097,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-65",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-16T15:16:00",
+    "tokens_prompt": 786,
+    "tokens_completion": 845,
+    "total_cost": 0.015033,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-66",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-16T11:05:00",
+    "tokens_prompt": 367,
+    "tokens_completion": 942,
+    "total_cost": 0.015231,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-67",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-16T16:24:00",
+    "tokens_prompt": 478,
+    "tokens_completion": 1089,
+    "total_cost": 0.001481,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-68",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-16T12:15:00",
+    "tokens_prompt": 800,
+    "tokens_completion": 828,
+    "total_cost": 0.001235,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-69",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-16T11:23:00",
+    "tokens_prompt": 502,
+    "tokens_completion": 804,
+    "total_cost": 0.06783,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-70",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-16T09:17:00",
+    "tokens_prompt": 1074,
+    "tokens_completion": 619,
+    "total_cost": 0.062535,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-71",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-16T21:18:00",
+    "tokens_prompt": 474,
+    "tokens_completion": 836,
+    "total_cost": 0.001164,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-72",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-17T18:46:00",
+    "tokens_prompt": 748,
+    "tokens_completion": 364,
+    "total_cost": 0.000642,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-73",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T21:02:00",
+    "tokens_prompt": 1093,
+    "tokens_completion": 616,
+    "total_cost": 0.012519,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-74",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T10:23:00",
+    "tokens_prompt": 293,
+    "tokens_completion": 311,
+    "total_cost": 0.005544,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-75",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T15:59:00",
+    "tokens_prompt": 200,
+    "tokens_completion": 362,
+    "total_cost": 0.00603,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-76",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-17T08:23:00",
+    "tokens_prompt": 351,
+    "tokens_completion": 717,
+    "total_cost": 0.000984,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-77",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-17T17:21:00",
+    "tokens_prompt": 423,
+    "tokens_completion": 868,
+    "total_cost": 0.001191,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-78",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T15:03:00",
+    "tokens_prompt": 898,
+    "tokens_completion": 795,
+    "total_cost": 0.014619,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-79",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-17T11:42:00",
+    "tokens_prompt": 529,
+    "tokens_completion": 399,
+    "total_cost": 0.03786,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-80",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T10:33:00",
+    "tokens_prompt": 175,
+    "tokens_completion": 353,
+    "total_cost": 0.00582,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-81",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T17:27:00",
+    "tokens_prompt": 909,
+    "tokens_completion": 526,
+    "total_cost": 0.010617,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-82",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-17T16:20:00",
+    "tokens_prompt": 241,
+    "tokens_completion": 371,
+    "total_cost": 0.006288,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-83",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-17T18:40:00",
+    "tokens_prompt": 355,
+    "tokens_completion": 727,
+    "total_cost": 0.05985,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-84",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-18T13:08:00",
+    "tokens_prompt": 381,
+    "tokens_completion": 717,
+    "total_cost": 0.000991,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-85",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T15:08:00",
+    "tokens_prompt": 50,
+    "tokens_completion": 323,
+    "total_cost": 0.004995,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-86",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T16:20:00",
+    "tokens_prompt": 852,
+    "tokens_completion": 730,
+    "total_cost": 0.013506,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-87",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-18T19:40:00",
+    "tokens_prompt": 568,
+    "tokens_completion": 628,
+    "total_cost": 0.05562,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-88",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T16:15:00",
+    "tokens_prompt": 508,
+    "tokens_completion": 1186,
+    "total_cost": 0.019314,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-89",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T12:28:00",
+    "tokens_prompt": 679,
+    "tokens_completion": 1283,
+    "total_cost": 0.021282,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-90",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T12:04:00",
+    "tokens_prompt": 358,
+    "tokens_completion": 1163,
+    "total_cost": 0.018519,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-91",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T15:02:00",
+    "tokens_prompt": 1113,
+    "tokens_completion": 562,
+    "total_cost": 0.011769,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-92",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T19:54:00",
+    "tokens_prompt": 637,
+    "tokens_completion": 762,
+    "total_cost": 0.013341,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-93",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T20:50:00",
+    "tokens_prompt": 633,
+    "tokens_completion": 528,
+    "total_cost": 0.009819,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-94",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-18T16:22:00",
+    "tokens_prompt": 561,
+    "tokens_completion": 720,
+    "total_cost": 0.00104,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-95",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T17:20:00",
+    "tokens_prompt": 470,
+    "tokens_completion": 974,
+    "total_cost": 0.01602,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-96",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T11:46:00",
+    "tokens_prompt": 494,
+    "tokens_completion": 1132,
+    "total_cost": 0.018462,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-97",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T16:51:00",
+    "tokens_prompt": 263,
+    "tokens_completion": 132,
+    "total_cost": 0.002769,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-98",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-18T18:51:00",
+    "tokens_prompt": 254,
+    "tokens_completion": 269,
+    "total_cost": 0.004797,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-99",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-19T17:36:00",
+    "tokens_prompt": 502,
+    "tokens_completion": 1015,
+    "total_cost": 0.016731,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-100",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-19T11:14:00",
+    "tokens_prompt": 719,
+    "tokens_completion": 784,
+    "total_cost": 0.013917,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-101",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-19T12:38:00",
+    "tokens_prompt": 296,
+    "tokens_completion": 592,
+    "total_cost": 0.009768,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-102",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-19T10:19:00",
+    "tokens_prompt": 655,
+    "tokens_completion": 1060,
+    "total_cost": 0.017865,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-103",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-19T17:00:00",
+    "tokens_prompt": 749,
+    "tokens_completion": 1088,
+    "total_cost": 0.092835,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-104",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-19T22:03:00",
+    "tokens_prompt": 469,
+    "tokens_completion": 1112,
+    "total_cost": 0.001507,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-105",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-19T21:09:00",
+    "tokens_prompt": 507,
+    "tokens_completion": 734,
+    "total_cost": 0.012531,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-106",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-19T09:34:00",
+    "tokens_prompt": 992,
+    "tokens_completion": 672,
+    "total_cost": 0.001088,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-107",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-20T08:17:00",
+    "tokens_prompt": 411,
+    "tokens_completion": 429,
+    "total_cost": 0.007668,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-108",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-20T18:07:00",
+    "tokens_prompt": 727,
+    "tokens_completion": 842,
+    "total_cost": 0.014811,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-109",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-20T13:46:00",
+    "tokens_prompt": 948,
+    "tokens_completion": 603,
+    "total_cost": 0.011889,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-110",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-20T15:45:00",
+    "tokens_prompt": 1031,
+    "tokens_completion": 770,
+    "total_cost": 0.073215,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-111",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-20T08:02:00",
+    "tokens_prompt": 579,
+    "tokens_completion": 946,
+    "total_cost": 0.079635,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-112",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-20T19:47:00",
+    "tokens_prompt": 953,
+    "tokens_completion": 329,
+    "total_cost": 0.007794,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-113",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-20T10:09:00",
+    "tokens_prompt": 484,
+    "tokens_completion": 1318,
+    "total_cost": 0.10611,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-114",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-20T18:32:00",
+    "tokens_prompt": 278,
+    "tokens_completion": 807,
+    "total_cost": 0.001078,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-115",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-20T20:52:00",
+    "tokens_prompt": 428,
+    "tokens_completion": 940,
+    "total_cost": 0.015384,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-116",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-21T09:14:00",
+    "tokens_prompt": 296,
+    "tokens_completion": 875,
+    "total_cost": 0.014013,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-117",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-21T14:05:00",
+    "tokens_prompt": 648,
+    "tokens_completion": 684,
+    "total_cost": 0.012204,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-118",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-21T20:02:00",
+    "tokens_prompt": 546,
+    "tokens_completion": 1154,
+    "total_cost": 0.001579,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-119",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-21T17:58:00",
+    "tokens_prompt": 919,
+    "tokens_completion": 373,
+    "total_cost": 0.04176,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-120",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-21T09:25:00",
+    "tokens_prompt": 842,
+    "tokens_completion": 1016,
+    "total_cost": 0.00148,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-121",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-21T09:43:00",
+    "tokens_prompt": 233,
+    "tokens_completion": 239,
+    "total_cost": 0.02142,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-122",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-21T14:51:00",
+    "tokens_prompt": 881,
+    "tokens_completion": 666,
+    "total_cost": 0.063165,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-123",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-21T11:12:00",
+    "tokens_prompt": 298,
+    "tokens_completion": 729,
+    "total_cost": 0.011829,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-124",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-21T18:49:00",
+    "tokens_prompt": 592,
+    "tokens_completion": 814,
+    "total_cost": 0.001166,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-125",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-21T10:55:00",
+    "tokens_prompt": 628,
+    "tokens_completion": 744,
+    "total_cost": 0.001087,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-126",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-21T13:40:00",
+    "tokens_prompt": 603,
+    "tokens_completion": 654,
+    "total_cost": 0.011619,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-127",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-21T21:54:00",
+    "tokens_prompt": 603,
+    "tokens_completion": 2041,
+    "total_cost": 0.002702,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-128",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-22T20:37:00",
+    "tokens_prompt": 573,
+    "tokens_completion": 373,
+    "total_cost": 0.00061,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-129",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-22T22:25:00",
+    "tokens_prompt": 1027,
+    "tokens_completion": 622,
+    "total_cost": 0.001034,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-130",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-22T22:36:00",
+    "tokens_prompt": 398,
+    "tokens_completion": 690,
+    "total_cost": 0.011544,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-131",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-22T21:50:00",
+    "tokens_prompt": 438,
+    "tokens_completion": 793,
+    "total_cost": 0.013209,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-132",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-22T17:52:00",
+    "tokens_prompt": 163,
+    "tokens_completion": 164,
+    "total_cost": 0.002949,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-133",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-22T11:10:00",
+    "tokens_prompt": 180,
+    "tokens_completion": 372,
+    "total_cost": 0.00612,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-134",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-22T12:26:00",
+    "tokens_prompt": 153,
+    "tokens_completion": 345,
+    "total_cost": 0.000469,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-135",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T22:25:00",
+    "tokens_prompt": 452,
+    "tokens_completion": 736,
+    "total_cost": 0.012396,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-136",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T18:30:00",
+    "tokens_prompt": 1361,
+    "tokens_completion": 643,
+    "total_cost": 0.013728,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-137",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T22:07:00",
+    "tokens_prompt": 430,
+    "tokens_completion": 507,
+    "total_cost": 0.008895,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-138",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T13:22:00",
+    "tokens_prompt": 409,
+    "tokens_completion": 549,
+    "total_cost": 0.009462,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-139",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T16:23:00",
+    "tokens_prompt": 496,
+    "tokens_completion": 972,
+    "total_cost": 0.016068,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-140",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T08:52:00",
+    "tokens_prompt": 678,
+    "tokens_completion": 1601,
+    "total_cost": 0.026049,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-141",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-23T20:35:00",
+    "tokens_prompt": 362,
+    "tokens_completion": 1284,
+    "total_cost": 0.10173,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-142",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T18:29:00",
+    "tokens_prompt": 998,
+    "tokens_completion": 637,
+    "total_cost": 0.012549,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-143",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T10:51:00",
+    "tokens_prompt": 868,
+    "tokens_completion": 637,
+    "total_cost": 0.012159,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-144",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-23T21:26:00",
+    "tokens_prompt": 515,
+    "tokens_completion": 755,
+    "total_cost": 0.06435,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-145",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-23T16:43:00",
+    "tokens_prompt": 698,
+    "tokens_completion": 668,
+    "total_cost": 0.001009,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-146",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T19:35:00",
+    "tokens_prompt": 693,
+    "tokens_completion": 543,
+    "total_cost": 0.010224,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-147",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-23T10:48:00",
+    "tokens_prompt": 519,
+    "tokens_completion": 1165,
+    "total_cost": 0.019032,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-148",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-23T22:55:00",
+    "tokens_prompt": 487,
+    "tokens_completion": 1315,
+    "total_cost": 0.001766,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-149",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T12:33:00",
+    "tokens_prompt": 748,
+    "tokens_completion": 833,
+    "total_cost": 0.014739,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-150",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T12:18:00",
+    "tokens_prompt": 156,
+    "tokens_completion": 125,
+    "total_cost": 0.002343,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-151",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T10:34:00",
+    "tokens_prompt": 654,
+    "tokens_completion": 718,
+    "total_cost": 0.012732,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-152",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-24T18:10:00",
+    "tokens_prompt": 669,
+    "tokens_completion": 894,
+    "total_cost": 0.077085,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-153",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T13:55:00",
+    "tokens_prompt": 861,
+    "tokens_completion": 501,
+    "total_cost": 0.010098,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-154",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-24T08:03:00",
+    "tokens_prompt": 1056,
+    "tokens_completion": 661,
+    "total_cost": 0.065415,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-155",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T10:38:00",
+    "tokens_prompt": 344,
+    "tokens_completion": 992,
+    "total_cost": 0.015912,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-156",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-24T08:05:00",
+    "tokens_prompt": 888,
+    "tokens_completion": 755,
+    "total_cost": 0.069945,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-157",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T09:51:00",
+    "tokens_prompt": 997,
+    "tokens_completion": 516,
+    "total_cost": 0.010731,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-158",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-24T11:54:00",
+    "tokens_prompt": 470,
+    "tokens_completion": 1255,
+    "total_cost": 0.020235,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-159",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-25T12:27:00",
+    "tokens_prompt": 774,
+    "tokens_completion": 460,
+    "total_cost": 0.009222,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-160",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-25T14:47:00",
+    "tokens_prompt": 803,
+    "tokens_completion": 872,
+    "total_cost": 0.015489,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-161",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-25T14:52:00",
+    "tokens_prompt": 778,
+    "tokens_completion": 832,
+    "total_cost": 0.001234,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-162",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-25T13:26:00",
+    "tokens_prompt": 169,
+    "tokens_completion": 264,
+    "total_cost": 0.004467,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-163",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-25T14:28:00",
+    "tokens_prompt": 540,
+    "tokens_completion": 621,
+    "total_cost": 0.000911,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-164",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-25T22:07:00",
+    "tokens_prompt": 117,
+    "tokens_completion": 275,
+    "total_cost": 0.000373,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-165",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-25T21:52:00",
+    "tokens_prompt": 50,
+    "tokens_completion": 782,
+    "total_cost": 0.0594,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-166",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-25T08:50:00",
+    "tokens_prompt": 495,
+    "tokens_completion": 540,
+    "total_cost": 0.000799,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-167",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-25T11:50:00",
+    "tokens_prompt": 599,
+    "tokens_completion": 1568,
+    "total_cost": 0.025317,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-168",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-25T14:45:00",
+    "tokens_prompt": 89,
+    "tokens_completion": 225,
+    "total_cost": 0.000303,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-169",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-25T08:50:00",
+    "tokens_prompt": 478,
+    "tokens_completion": 577,
+    "total_cost": 0.010089,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-170",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-26T15:52:00",
+    "tokens_prompt": 646,
+    "tokens_completion": 845,
+    "total_cost": 0.073065,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-171",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-26T15:04:00",
+    "tokens_prompt": 438,
+    "tokens_completion": 1335,
+    "total_cost": 0.106695,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-172",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T11:20:00",
+    "tokens_prompt": 472,
+    "tokens_completion": 1398,
+    "total_cost": 0.022386,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-173",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T18:53:00",
+    "tokens_prompt": 415,
+    "tokens_completion": 1237,
+    "total_cost": 0.0198,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-174",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T08:31:00",
+    "tokens_prompt": 529,
+    "tokens_completion": 935,
+    "total_cost": 0.015612,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-175",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T19:21:00",
+    "tokens_prompt": 584,
+    "tokens_completion": 1317,
+    "total_cost": 0.021507,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-176",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T22:28:00",
+    "tokens_prompt": 519,
+    "tokens_completion": 1413,
+    "total_cost": 0.022752,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-177",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T10:42:00",
+    "tokens_prompt": 570,
+    "tokens_completion": 576,
+    "total_cost": 0.01035,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-178",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-26T11:18:00",
+    "tokens_prompt": 464,
+    "tokens_completion": 1705,
+    "total_cost": 0.026967,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-179",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-26T10:48:00",
+    "tokens_prompt": 1225,
+    "tokens_completion": 758,
+    "total_cost": 0.001254,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-180",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-27T21:12:00",
+    "tokens_prompt": 750,
+    "tokens_completion": 378,
+    "total_cost": 0.0396,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-181",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-27T10:51:00",
+    "tokens_prompt": 1214,
+    "tokens_completion": 397,
+    "total_cost": 0.009597,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-182",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-27T08:17:00",
+    "tokens_prompt": 828,
+    "tokens_completion": 670,
+    "total_cost": 0.012534,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-183",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-27T18:59:00",
+    "tokens_prompt": 216,
+    "tokens_completion": 248,
+    "total_cost": 0.004368,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-184",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-27T09:47:00",
+    "tokens_prompt": 237,
+    "tokens_completion": 224,
+    "total_cost": 0.004071,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-185",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-27T12:46:00",
+    "tokens_prompt": 1253,
+    "tokens_completion": 461,
+    "total_cost": 0.000889,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-186",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-27T20:50:00",
+    "tokens_prompt": 220,
+    "tokens_completion": 491,
+    "total_cost": 0.000669,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-187",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-27T17:50:00",
+    "tokens_prompt": 536,
+    "tokens_completion": 1164,
+    "total_cost": 0.001589,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-188",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-27T18:39:00",
+    "tokens_prompt": 586,
+    "tokens_completion": 689,
+    "total_cost": 0.060465,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-189",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-27T12:07:00",
+    "tokens_prompt": 605,
+    "tokens_completion": 2016,
+    "total_cost": 0.160275,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-190",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-27T13:58:00",
+    "tokens_prompt": 204,
+    "tokens_completion": 340,
+    "total_cost": 0.02856,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-191",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T15:20:00",
+    "tokens_prompt": 861,
+    "tokens_completion": 852,
+    "total_cost": 0.015363,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-192",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T21:46:00",
+    "tokens_prompt": 229,
+    "tokens_completion": 874,
+    "total_cost": 0.013797,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-193",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-28T11:09:00",
+    "tokens_prompt": 639,
+    "tokens_completion": 757,
+    "total_cost": 0.06636,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-194",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T15:38:00",
+    "tokens_prompt": 778,
+    "tokens_completion": 609,
+    "total_cost": 0.011469,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-195",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T17:25:00",
+    "tokens_prompt": 585,
+    "tokens_completion": 533,
+    "total_cost": 0.00975,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-196",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T12:04:00",
+    "tokens_prompt": 542,
+    "tokens_completion": 520,
+    "total_cost": 0.009426,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-197",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T09:14:00",
+    "tokens_prompt": 262,
+    "tokens_completion": 175,
+    "total_cost": 0.003411,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-198",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T16:16:00",
+    "tokens_prompt": 927,
+    "tokens_completion": 377,
+    "total_cost": 0.008436,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-199",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T11:31:00",
+    "tokens_prompt": 643,
+    "tokens_completion": 335,
+    "total_cost": 0.006954,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-200",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-28T21:32:00",
+    "tokens_prompt": 393,
+    "tokens_completion": 1223,
+    "total_cost": 0.001627,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-201",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-28T17:40:00",
+    "tokens_prompt": 1254,
+    "tokens_completion": 694,
+    "total_cost": 0.014172,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-202",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-28T09:51:00",
+    "tokens_prompt": 581,
+    "tokens_completion": 1257,
+    "total_cost": 0.001717,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-203",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-29T12:18:00",
+    "tokens_prompt": 390,
+    "tokens_completion": 1174,
+    "total_cost": 0.01878,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-204",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-29T15:19:00",
+    "tokens_prompt": 165,
+    "tokens_completion": 193,
+    "total_cost": 0.000282,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-205",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-29T17:43:00",
+    "tokens_prompt": 1228,
+    "tokens_completion": 725,
+    "total_cost": 0.014559,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-206",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-29T21:32:00",
+    "tokens_prompt": 755,
+    "tokens_completion": 628,
+    "total_cost": 0.011685,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-207",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-29T11:25:00",
+    "tokens_prompt": 194,
+    "tokens_completion": 765,
+    "total_cost": 0.001005,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-208",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-29T19:38:00",
+    "tokens_prompt": 538,
+    "tokens_completion": 1181,
+    "total_cost": 0.096645,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-209",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-29T22:22:00",
+    "tokens_prompt": 769,
+    "tokens_completion": 1022,
+    "total_cost": 0.017637,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-210",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-29T14:16:00",
+    "tokens_prompt": 913,
+    "tokens_completion": 497,
+    "total_cost": 0.000849,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-211",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-29T14:57:00",
+    "tokens_prompt": 1166,
+    "tokens_completion": 685,
+    "total_cost": 0.001148,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-212",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-30T16:28:00",
+    "tokens_prompt": 718,
+    "tokens_completion": 1022,
+    "total_cost": 0.017484,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-213",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-30T11:52:00",
+    "tokens_prompt": 499,
+    "tokens_completion": 346,
+    "total_cost": 0.000557,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-214",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-30T20:50:00",
+    "tokens_prompt": 635,
+    "tokens_completion": 620,
+    "total_cost": 0.000934,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-215",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-30T19:20:00",
+    "tokens_prompt": 687,
+    "tokens_completion": 618,
+    "total_cost": 0.011331,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-216",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-30T17:31:00",
+    "tokens_prompt": 1015,
+    "tokens_completion": 497,
+    "total_cost": 0.000875,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-217",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-30T08:50:00",
+    "tokens_prompt": 1275,
+    "tokens_completion": 560,
+    "total_cost": 0.061125,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-218",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-30T14:01:00",
+    "tokens_prompt": 823,
+    "tokens_completion": 579,
+    "total_cost": 0.011154,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-219",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-30T20:02:00",
+    "tokens_prompt": 499,
+    "tokens_completion": 868,
+    "total_cost": 0.014517,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-220",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-30T09:25:00",
+    "tokens_prompt": 503,
+    "tokens_completion": 903,
+    "total_cost": 0.015054,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-221",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-30T17:17:00",
+    "tokens_prompt": 595,
+    "tokens_completion": 929,
+    "total_cost": 0.00131,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-222",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-31T17:21:00",
+    "tokens_prompt": 389,
+    "tokens_completion": 1491,
+    "total_cost": 0.023532,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-223",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-31T22:05:00",
+    "tokens_prompt": 633,
+    "tokens_completion": 1333,
+    "total_cost": 0.021894,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-224",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-01-31T20:44:00",
+    "tokens_prompt": 871,
+    "tokens_completion": 556,
+    "total_cost": 0.010953,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-225",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-31T13:51:00",
+    "tokens_prompt": 298,
+    "tokens_completion": 864,
+    "total_cost": 0.001154,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-226",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-31T11:06:00",
+    "tokens_prompt": 979,
+    "tokens_completion": 703,
+    "total_cost": 0.001123,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-227",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-01-31T13:49:00",
+    "tokens_prompt": 583,
+    "tokens_completion": 1700,
+    "total_cost": 0.136245,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-228",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-01-31T22:27:00",
+    "tokens_prompt": 152,
+    "tokens_completion": 331,
+    "total_cost": 0.000452,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-229",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-01T09:04:00",
+    "tokens_prompt": 781,
+    "tokens_completion": 486,
+    "total_cost": 0.000803,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-230",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-01T16:25:00",
+    "tokens_prompt": 639,
+    "tokens_completion": 1509,
+    "total_cost": 0.002046,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-231",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-01T16:09:00",
+    "tokens_prompt": 1150,
+    "tokens_completion": 573,
+    "total_cost": 0.012045,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-232",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-01T21:18:00",
+    "tokens_prompt": 815,
+    "tokens_completion": 872,
+    "total_cost": 0.001294,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-233",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-01T10:01:00",
+    "tokens_prompt": 666,
+    "tokens_completion": 426,
+    "total_cost": 0.008388,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-234",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-01T13:08:00",
+    "tokens_prompt": 675,
+    "tokens_completion": 303,
+    "total_cost": 0.03285,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-235",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-01T16:17:00",
+    "tokens_prompt": 908,
+    "tokens_completion": 585,
+    "total_cost": 0.011499,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-236",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-01T14:16:00",
+    "tokens_prompt": 481,
+    "tokens_completion": 1034,
+    "total_cost": 0.016953,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-237",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-02T09:29:00",
+    "tokens_prompt": 213,
+    "tokens_completion": 298,
+    "total_cost": 0.025545,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-238",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-02T11:01:00",
+    "tokens_prompt": 396,
+    "tokens_completion": 1207,
+    "total_cost": 0.019293,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-239",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-02T15:41:00",
+    "tokens_prompt": 194,
+    "tokens_completion": 218,
+    "total_cost": 0.003852,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-240",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-02T19:43:00",
+    "tokens_prompt": 516,
+    "tokens_completion": 1357,
+    "total_cost": 0.021903,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-241",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-02T12:40:00",
+    "tokens_prompt": 469,
+    "tokens_completion": 1456,
+    "total_cost": 0.116235,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-242",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-02T10:56:00",
+    "tokens_prompt": 218,
+    "tokens_completion": 56,
+    "total_cost": 0.000124,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-243",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-02T13:31:00",
+    "tokens_prompt": 526,
+    "tokens_completion": 510,
+    "total_cost": 0.009228,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-244",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T19:03:00",
+    "tokens_prompt": 460,
+    "tokens_completion": 1318,
+    "total_cost": 0.02115,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-245",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T08:41:00",
+    "tokens_prompt": 541,
+    "tokens_completion": 1291,
+    "total_cost": 0.020988,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-246",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-03T18:32:00",
+    "tokens_prompt": 436,
+    "tokens_completion": 588,
+    "total_cost": 0.000844,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-247",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-03T16:38:00",
+    "tokens_prompt": 110,
+    "tokens_completion": 481,
+    "total_cost": 0.037725,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-248",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-03T19:52:00",
+    "tokens_prompt": 573,
+    "tokens_completion": 418,
+    "total_cost": 0.000666,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-249",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T20:50:00",
+    "tokens_prompt": 773,
+    "tokens_completion": 591,
+    "total_cost": 0.011184,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-250",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T15:08:00",
+    "tokens_prompt": 254,
+    "tokens_completion": 215,
+    "total_cost": 0.003987,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-251",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T18:29:00",
+    "tokens_prompt": 776,
+    "tokens_completion": 790,
+    "total_cost": 0.014178,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-252",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-03T21:31:00",
+    "tokens_prompt": 606,
+    "tokens_completion": 1036,
+    "total_cost": 0.001447,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-253",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T08:09:00",
+    "tokens_prompt": 286,
+    "tokens_completion": 959,
+    "total_cost": 0.015243,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-254",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-03T08:18:00",
+    "tokens_prompt": 312,
+    "tokens_completion": 204,
+    "total_cost": 0.003996,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-255",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-04T08:52:00",
+    "tokens_prompt": 732,
+    "tokens_completion": 926,
+    "total_cost": 0.00134,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-256",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-04T14:18:00",
+    "tokens_prompt": 995,
+    "tokens_completion": 594,
+    "total_cost": 0.011895,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-257",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-04T18:35:00",
+    "tokens_prompt": 830,
+    "tokens_completion": 398,
+    "total_cost": 0.0423,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-258",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-04T20:09:00",
+    "tokens_prompt": 138,
+    "tokens_completion": 190,
+    "total_cost": 0.003264,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-259",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-04T09:27:00",
+    "tokens_prompt": 149,
+    "tokens_completion": 291,
+    "total_cost": 0.004812,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-260",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-04T15:42:00",
+    "tokens_prompt": 499,
+    "tokens_completion": 655,
+    "total_cost": 0.011322,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-261",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-04T13:26:00",
+    "tokens_prompt": 598,
+    "tokens_completion": 1515,
+    "total_cost": 0.024519,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-262",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-04T15:30:00",
+    "tokens_prompt": 626,
+    "tokens_completion": 966,
+    "total_cost": 0.016368,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-263",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-04T14:32:00",
+    "tokens_prompt": 849,
+    "tokens_completion": 823,
+    "total_cost": 0.07446,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-264",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-04T10:42:00",
+    "tokens_prompt": 420,
+    "tokens_completion": 1049,
+    "total_cost": 0.084975,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-265",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-05T22:51:00",
+    "tokens_prompt": 945,
+    "tokens_completion": 424,
+    "total_cost": 0.045975,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-266",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-05T21:53:00",
+    "tokens_prompt": 607,
+    "tokens_completion": 787,
+    "total_cost": 0.001136,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-267",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-05T20:58:00",
+    "tokens_prompt": 804,
+    "tokens_completion": 907,
+    "total_cost": 0.001335,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-268",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-05T16:41:00",
+    "tokens_prompt": 483,
+    "tokens_completion": 870,
+    "total_cost": 0.014499,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-269",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-05T18:18:00",
+    "tokens_prompt": 693,
+    "tokens_completion": 488,
+    "total_cost": 0.009399,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-270",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-05T08:58:00",
+    "tokens_prompt": 1201,
+    "tokens_completion": 489,
+    "total_cost": 0.010938,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-271",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-05T19:36:00",
+    "tokens_prompt": 861,
+    "tokens_completion": 783,
+    "total_cost": 0.001194,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-272",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-05T08:28:00",
+    "tokens_prompt": 603,
+    "tokens_completion": 432,
+    "total_cost": 0.008289,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-273",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-06T19:13:00",
+    "tokens_prompt": 258,
+    "tokens_completion": 1403,
+    "total_cost": 0.109095,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-274",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-06T08:15:00",
+    "tokens_prompt": 459,
+    "tokens_completion": 1106,
+    "total_cost": 0.017967,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-275",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-06T13:41:00",
+    "tokens_prompt": 370,
+    "tokens_completion": 1105,
+    "total_cost": 0.001474,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-276",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-06T14:56:00",
+    "tokens_prompt": 135,
+    "tokens_completion": 392,
+    "total_cost": 0.006285,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-277",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-06T19:00:00",
+    "tokens_prompt": 705,
+    "tokens_completion": 487,
+    "total_cost": 0.00942,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-278",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-06T17:49:00",
+    "tokens_prompt": 196,
+    "tokens_completion": 327,
+    "total_cost": 0.027465,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-279",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-06T08:12:00",
+    "tokens_prompt": 132,
+    "tokens_completion": 131,
+    "total_cost": 0.002361,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-280",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-06T15:53:00",
+    "tokens_prompt": 807,
+    "tokens_completion": 609,
+    "total_cost": 0.000963,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-281",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-06T08:56:00",
+    "tokens_prompt": 572,
+    "tokens_completion": 893,
+    "total_cost": 0.075555,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-282",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-06T15:26:00",
+    "tokens_prompt": 380,
+    "tokens_completion": 519,
+    "total_cost": 0.008925,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-283",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-06T11:28:00",
+    "tokens_prompt": 583,
+    "tokens_completion": 1074,
+    "total_cost": 0.017859,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-284",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-07T17:20:00",
+    "tokens_prompt": 412,
+    "tokens_completion": 1453,
+    "total_cost": 0.001919,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-285",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T13:08:00",
+    "tokens_prompt": 510,
+    "tokens_completion": 1011,
+    "total_cost": 0.016695,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-286",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T13:55:00",
+    "tokens_prompt": 601,
+    "tokens_completion": 1293,
+    "total_cost": 0.021198,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-287",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-07T22:43:00",
+    "tokens_prompt": 636,
+    "tokens_completion": 249,
+    "total_cost": 0.00047,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-288",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T13:34:00",
+    "tokens_prompt": 816,
+    "tokens_completion": 188,
+    "total_cost": 0.005268,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-289",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T10:17:00",
+    "tokens_prompt": 717,
+    "tokens_completion": 755,
+    "total_cost": 0.013476,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-290",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-07T20:39:00",
+    "tokens_prompt": 145,
+    "tokens_completion": 801,
+    "total_cost": 0.06225,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-291",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T21:30:00",
+    "tokens_prompt": 290,
+    "tokens_completion": 251,
+    "total_cost": 0.004635,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-292",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T10:16:00",
+    "tokens_prompt": 1101,
+    "tokens_completion": 558,
+    "total_cost": 0.011673,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-293",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-07T08:33:00",
+    "tokens_prompt": 1082,
+    "tokens_completion": 804,
+    "total_cost": 0.015306,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-294",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-07T09:19:00",
+    "tokens_prompt": 949,
+    "tokens_completion": 446,
+    "total_cost": 0.000795,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-295",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T16:05:00",
+    "tokens_prompt": 694,
+    "tokens_completion": 580,
+    "total_cost": 0.010782,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-296",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-08T09:02:00",
+    "tokens_prompt": 1005,
+    "tokens_completion": 396,
+    "total_cost": 0.000746,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-297",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T14:11:00",
+    "tokens_prompt": 694,
+    "tokens_completion": 1411,
+    "total_cost": 0.023247,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-298",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T18:38:00",
+    "tokens_prompt": 356,
+    "tokens_completion": 1295,
+    "total_cost": 0.020493,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-299",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-08T15:30:00",
+    "tokens_prompt": 580,
+    "tokens_completion": 1009,
+    "total_cost": 0.084375,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-300",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T17:36:00",
+    "tokens_prompt": 337,
+    "tokens_completion": 732,
+    "total_cost": 0.011991,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-301",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T09:39:00",
+    "tokens_prompt": 704,
+    "tokens_completion": 656,
+    "total_cost": 0.011952,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-302",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T11:30:00",
+    "tokens_prompt": 132,
+    "tokens_completion": 351,
+    "total_cost": 0.005661,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-303",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-08T17:09:00",
+    "tokens_prompt": 771,
+    "tokens_completion": 837,
+    "total_cost": 0.014868,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-304",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-09T13:00:00",
+    "tokens_prompt": 724,
+    "tokens_completion": 1609,
+    "total_cost": 0.002192,
+    "task_type": "writing"
+  },
+  {
+    "id": "gen-305",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T14:34:00",
+    "tokens_prompt": 638,
+    "tokens_completion": 543,
+    "total_cost": 0.010059,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-306",
+    "model": "anthropic/claude-opus-4",
+    "created_at": "2026-02-09T18:15:00",
+    "tokens_prompt": 698,
+    "tokens_completion": 578,
+    "total_cost": 0.05382,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-307",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T16:59:00",
+    "tokens_prompt": 444,
+    "tokens_completion": 279,
+    "total_cost": 0.005517,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-308",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T10:01:00",
+    "tokens_prompt": 782,
+    "tokens_completion": 984,
+    "total_cost": 0.017106,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-309",
+    "model": "anthropic/claude-haiku-3.5",
+    "created_at": "2026-02-09T18:53:00",
+    "tokens_prompt": 686,
+    "tokens_completion": 555,
+    "total_cost": 0.000865,
+    "task_type": "coding"
+  },
+  {
+    "id": "gen-310",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T13:25:00",
+    "tokens_prompt": 629,
+    "tokens_completion": 1067,
+    "total_cost": 0.017892,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-311",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T18:34:00",
+    "tokens_prompt": 150,
+    "tokens_completion": 312,
+    "total_cost": 0.00513,
+    "task_type": "chat"
+  },
+  {
+    "id": "gen-312",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T11:47:00",
+    "tokens_prompt": 235,
+    "tokens_completion": 603,
+    "total_cost": 0.00975,
+    "task_type": "research"
+  },
+  {
+    "id": "gen-313",
+    "model": "anthropic/claude-sonnet-4.5",
+    "created_at": "2026-02-09T12:31:00",
+    "tokens_prompt": 482,
+    "tokens_completion": 933,
+    "total_cost": 0.015441,
+    "task_type": "research"
+  }
+]
